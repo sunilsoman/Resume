@@ -1,0 +1,17 @@
+# Temporary files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv
+
+# Output files
+*.pdf
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary LaTeX files
+*.out
+*.synctex.gz

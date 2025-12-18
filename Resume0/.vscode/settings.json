@@ -1,0 +1,21 @@
+{
+    "latex-workshop.latex.tools": [
+  {
+    "name": "latexmk-xelatex",
+    "command": "latexmk",
+    "args": [
+      "-xelatex",
+      "-f",
+      "-interaction=nonstopmode",
+      "-synctex=1",
+      "%DOC%"
+    ]
+  }
+],
+"latex-workshop.latex.recipes": [
+  {
+    "name": "xelatex",
+    "tools": ["latexmk-xelatex"]
+  }
+],
+}
